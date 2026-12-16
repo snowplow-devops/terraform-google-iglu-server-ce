@@ -36,7 +36,7 @@ locals {
 
 module "iglu_db" {
   source  = "snowplow-devops/cloud-sql/google"
-  version = "0.3.0"
+  version = "0.4.4"
 
   name = "iglu-db"
 
@@ -72,7 +72,7 @@ module "iglu_server" {
 
 module "iglu_lb" {
   source  = "snowplow-devops/lb/google"
-  version = "0.3.0"
+  version = "0.4.4"
 
   name = "iglu-lb"
 
