@@ -40,7 +40,7 @@ module "iglu_db" {
 
   name = "iglu-db"
 
-  region      = local.region
+  region      = var.region
   db_name     = local.iglu_db_name
   db_username = local.iglu_db_username
   db_password = local.iglu_db_password
